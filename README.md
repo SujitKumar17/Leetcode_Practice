@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1882-process-tasks-using-servers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1882-process-tasks-using-servers) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2256-minimum-average-difference](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2256-minimum-average-difference) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0174-dungeon-game) |
 | [0264-ugly-number-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0264-ugly-number-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0174-dungeon-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0174-dungeon-game) |
 | [1267-count-servers-that-communicate](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/3665-twisted-mirror-path-count) |
