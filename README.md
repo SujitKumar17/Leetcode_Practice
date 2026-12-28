@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0174-dungeon-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1260-shift-2d-grid) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0140-word-break-ii) |
 | [0174-dungeon-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0174-dungeon-game) |
 | [0264-ugly-number-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0264-ugly-number-ii) |
+| [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0050-powx-n) |
+| [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 ## Hash Table
 |  |
 | ------- |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1201-ugly-number-iii) |
@@ -621,4 +625,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
