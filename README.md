@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 | [1202-smallest-string-with-swaps](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1267-count-servers-that-communicate) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0174-dungeon-game) |
 | [0264-ugly-number-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0264-ugly-number-ii) |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0672-bulb-switcher-ii) |
+| [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -629,12 +632,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 ## Zero-Sum Game
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
