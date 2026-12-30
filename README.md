@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1406-stone-game-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0264-ugly-number-ii) |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1406-stone-game-iii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1352-product-of-the-last-k-numbers) |
+| [1406-stone-game-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1406-stone-game-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3360-stone-removal-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -637,14 +640,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1406-stone-game-iii) |
 ## Game Theory
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1406-stone-game-iii) |
 ## Zero-Sum Game
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1406-stone-game-iii) |
 <!---LeetCode Topics End-->
