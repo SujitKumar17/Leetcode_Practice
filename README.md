@@ -440,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/2141-maximum-running-time-of-n-computers) |
@@ -654,4 +655,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/1406-stone-game-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SujitKumar17/Leetcode_Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
